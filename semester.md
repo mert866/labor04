@@ -1,3 +1,20 @@
 # Sommersemester 2026
+
 Übersicht über die Veranstaltungen im Semester
-## Vorlesungen
+
+## Module
+
+### Software-Technik
+
+- Grundlagen
+- Prozessmodelle
+- Agile Methoden
+- Anforderungsanalyse
+- Designmuster
+
+### Signale und Systeme
+
+- Fourier-Analyse
+- Laplace-Transformation
+
+### Mathematik 3
