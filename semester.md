@@ -11,10 +11,10 @@
 - Agile Methoden
 - Anforderungsanalyse
 - Designmuster
-
+  
 ### Signale und Systeme
 
 - Fourier-Analyse
 - Laplace-Transformation
-
+  
 ### Mathematik 3
