@@ -1,4 +1,4 @@
-# Sommersemester 2026
+# Sommersemester 2026 - Aktualisiert
 
 Übersicht über die Veranstaltungen im Semester
 
